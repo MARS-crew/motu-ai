@@ -1,0 +1,1 @@
+"""Motu AI web application."""
